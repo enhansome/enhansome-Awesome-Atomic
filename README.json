@@ -16,10 +16,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T03:46:16Z",
-            "open_issues": 506,
+            "open_issues": 508,
             "owner": "kairos-io",
             "repo": "kairos",
-            "stars": 1877,
+            "stars": 1878,
             "topics": [
               "baremetal",
               "cloud",
@@ -112,11 +112,11 @@
                     "id": 599731589,
                     "language": "Shell",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T18:14:01Z",
+                    "last_commit": "2026-11-29T01:12:28Z",
                     "open_issues": 845,
                     "owner": "ublue-os",
                     "repo": "bazzite",
-                    "stars": 9422,
+                    "stars": 9427,
                     "topics": [
                       "bazzite",
                       "desktop",
@@ -156,11 +156,11 @@
                         "id": 686460804,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-27T21:42:26Z",
+                        "last_commit": "2026-11-29T03:07:17Z",
                         "open_issues": 150,
                         "owner": "secureblue",
                         "repo": "secureblue",
-                        "stars": 1143,
+                        "stars": 1144,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T13:24:01.182Z"
@@ -213,7 +213,7 @@
                 "open_issues": 30,
                 "owner": "nix-community",
                 "repo": "awesome-nix",
-                "stars": 5566,
+                "stars": 5568,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -245,7 +245,7 @@
             "language": "Go",
             "license": "GPL-3.0",
             "last_commit": "2026-11-27T07:27:11Z",
-            "open_issues": 152,
+            "open_issues": 153,
             "owner": "89luca89",
             "repo": "distrobox",
             "stars": 13146,
@@ -290,7 +290,7 @@
             "open_issues": 466,
             "owner": "jetify-com",
             "repo": "devbox",
-            "stars": 12486,
+            "stars": 12490,
             "topics": [
               "build-system",
               "build-tool",
@@ -424,11 +424,11 @@
             "id": 146918141,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T22:33:53Z",
-            "open_issues": 258,
+            "last_commit": "2026-11-28T12:48:17Z",
+            "open_issues": 257,
             "owner": "containers",
             "repo": "toolbox",
-            "stars": 3551,
+            "stars": 3550,
             "topics": [
               "containers",
               "linux"
@@ -483,11 +483,11 @@
             "id": 572685958,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T00:18:21Z",
-            "open_issues": 383,
+            "last_commit": "2026-11-29T00:38:53Z",
+            "open_issues": 384,
             "owner": "bootc-dev",
             "repo": "bootc",
-            "stars": 2383,
+            "stars": 2385,
             "topics": []
           },
           "first_seen": "2026-08-28T13:24:01.182Z"
@@ -530,7 +530,7 @@
             "open_issues": 433,
             "owner": "ostreedev",
             "repo": "ostree",
-            "stars": 1712,
+            "stars": 1711,
             "topics": [
               "ostree",
               "package-manager"
@@ -614,7 +614,7 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-23T14:13:27Z",
-            "open_issues": 56,
+            "open_issues": 57,
             "owner": "coreos",
             "repo": "bootupd",
             "stars": 198,
@@ -827,7 +827,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:29:24.312Z",
+    "last_updated": "2026-11-29T09:29:51.260Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome curated knowledge-base about atomic systems",
